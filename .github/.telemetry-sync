@@ -1,4 +1,4 @@
 date=2026-11-29
-seq=27
-ts=1795930899
-scope=can-frame
+seq=28
+ts=1795930903
+scope=pgn-decoder
