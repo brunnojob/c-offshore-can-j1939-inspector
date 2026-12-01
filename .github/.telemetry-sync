@@ -1,4 +1,4 @@
 date=2026-12-01
-seq=11
-ts=1796112990
-scope=bus-load
+seq=12
+ts=1796112992
+scope=can-frame
