@@ -1,4 +1,4 @@
 date=2026-12-07
-seq=556
-ts=1796618639
-scope=bus-load
+seq=557
+ts=1796618640
+scope=pgn-decoder
