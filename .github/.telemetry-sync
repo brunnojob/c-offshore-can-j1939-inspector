@@ -1,4 +1,4 @@
 date=2026-12-07
-seq=2
-ts=1796617831
-scope=bus-load
+seq=3
+ts=1796617837
+scope=spn-table
